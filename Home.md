@@ -18,13 +18,19 @@ Built upon our projects, the [UniqueBible App](https://github.com/eliranwong/Uni
 
 * enter multiple references to display verses
 
-* enter a bible version abbreviation, e.g. KJV, to switch to a particular bible version")
+* enter a bible version abbreviation, e.g. KJV, to switch to a particular bible version
 
-* enter a search query to perform a simple search")
+* enter a search query to perform a simple search
 
-* enter '.verses' or press 'Ctrl+F' to perform a detailed search for verses")
+* enter '.verses' or press 'Ctrl+F' to perform a detailed search for verses
 
-* enter '.paragraphs' or press 'Esc+F' to perform a detailed search for paragraphs")
+* enter '.paragraphs' or press 'Esc+F' to perform a detailed search for paragraphs
+
+* enter '.bibles' or press 'Esc+P' to select bibles for comparison
+
+* press 'Ctrl+P' to toggle bible comparison
+
+* press 'Ctrl+K' to display all available keyboard shortcuts
 
 * enter '{config.exit_entry}' or press 'Ctrl+Q' to exit current feature of quit the app
 
